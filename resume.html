@@ -9,18 +9,18 @@
     <nav>
         <a href="cover-letter.html">Cover Letter</a>
         <a href="career-goals.html">Career Goals</a>
-    </nav>
+    </nav>   
+    <header>
+        <h1>Alexander Hallett</h1>
+        <p>Town, TX &middot; (555) 123-4567 &middot; sample@email.com &middot;<div id="date"></div></p>
+        
+        <script>
+            const dateId = document.getElementById("date")
+            const currentDate = new Date()
+            dateId.textContent=currentDate.toDateString()
+        </script>
+    </header>
     <main>
-        <section>
-            <h1>Alexander Hallett</h1>
-            <p>Rockwall, TX &middot; (555) 123-4567 &middot; sample@email.com &middot;<div id="date"></div></p>
-            
-            <script>
-                const dateId = document.getElementById("date")
-                const currentDate = new Date()
-                dateId.textContent=currentDate.toDateString()
-            </script>
-        </section>
         <hr>
         <section>
             <table>
@@ -58,7 +58,7 @@
             <h2>EDUCATION</h2>
             <p><strong>Bachelor's Degree, Computer Science</strong> &middot; (October 2026 - Present)<br><em>Western Governor's Univeristy</em></p>
             <p><strong>The Odin Project</strong> &middot; (June 2025 - June 2026)<br<em>Open-source, full-stack, web development curriculum covering JavaScript, HTML, CSS, React, SQL, and Node.js</em></p>
-            <p><strong>Bachelor's Degree, Sociology</strong> &middot; (September 2017 - August 2021)<br><em>University of California, San Diego</em></p>
+            <p><strong>Bachelor's Degree, Sociology</strong> &middot; (September 2017 - August 2021)<br><em>University of California</em></p>
         </section>
         <hr>
         <section>
@@ -88,11 +88,11 @@
             </p>
         </section>
     </main>
+    <footer>
+        <p>Webpage by <span>Alex Hallett</span></p>
+        <article>
+            <a href="https://tasks.wgu.edu/student/013731524/course/37940018/task/4971/overview">Grading Rubric</a>
+        </article>
+    </footer>
 </body>
-<footer>
-    <p>Webpage by <span>Alex Hallett</span></p>
-    <article>
-        <a href="https://tasks.wgu.edu/student/013731524/course/37940018/task/4971/overview">Grading Rubric</a>
-    </article>
-</footer>
 </html>
