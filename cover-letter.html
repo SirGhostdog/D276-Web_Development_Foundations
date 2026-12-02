@@ -3,17 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Cover Letter</title>
 </head>
 <body>
-     <nav>
-        <a href="resume.html">Resume</a>
-        <a href="career-goals.html">Career Goals</a>
-    </nav> 
-    <main>
-        <header>
-            <p>Alex Hallett <br>(555) 123-4567 <br>sample@email.com</p>
-        </header>
+    <header>
+        <nav>
+            <a href="resume.html">Resume</a>
+            <a href="career-goals.html">Career Goals</a>
+        </nav>
+    </header> 
+    <main id="cover-main">
+        <section id="info-head">
+            <h1>Alex Hallett</h1>
+            <p>(555) 123-4567 <br>sample@email.com</p>
+        </section>
+        
         <hr>
         <div id="date"></div>
          <script>
@@ -21,7 +26,6 @@
             const currentDate = new Date()
             dateId.textContent=currentDate.toDateString()
         </script>
-
         <section>
             <p>RE:<mark>POSITION</mark></p>
             <p>To Whom it May Concern,</p>
@@ -40,7 +44,7 @@
                 I bring a set of talents that I believe would be valuable to your organization. 
                 In my time spent in the County Sheriff’s Department, I honed in on my
                 abilities to not only be a good follower, but also a good leader. <strong>Tie into requirements 
-                listed in job listing.</strong> My <em>company's mission statement/core values</em> supports the
+                listed in job listing.</strong> My <mark class="fill-in"><em>company's mission statement/core values</em></mark> supports the
                 foundation of being a team member at <mark>COMPANY</mark>.
             </p> 
         </section>
@@ -50,7 +54,7 @@
                 I strongly believe that my dedication towards excellent work and my strength in 
                 teamwork will contribute to your team’s efforts. As a graduate with a BA in 
                 Sociology from Univerity of California, I have gained valuable experience in 
-                <em>company's mission statements/core values</em>
+                <mark class="fill-in"><em>company's mission statements/core values.</em></mark>
             </p>
         </section>
 

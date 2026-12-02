@@ -3,28 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Resume</title>
 </head>
 <body>
-    <nav>
-        <a href="cover-letter.html">Cover Letter</a>
-        <a href="career-goals.html">Career Goals</a>
-    </nav>   
     <header>
-        <h1>Alexander Hallett</h1>
-        <p>Town, TX &middot; (555) 123-4567 &middot; sample@email.com &middot;<div id="date"></div></p>
-        
-        <script>
-            const dateId = document.getElementById("date")
-            const currentDate = new Date()
-            dateId.textContent=currentDate.toDateString()
-        </script>
+        <nav>
+            <a class="pageNav" href="cover-letter.html">Cover Letter</a>
+            <a class="pageNav" href="career-goals.html">Career Goals</a>
+        </nav> 
     </header>
     <main>
+        <section id="info-head">
+            <h1>Alexander Hallett</h1>
+            <p>Town, TX &middot; (555) 123-4567 &middot; sample@email.com &middot;<div id="date"></div></p>
+            
+            <script>
+                const dateId = document.getElementById("date")
+                const currentDate = new Date()
+                dateId.textContent=currentDate.toDateString()
+            </script>
+        </section>
         <hr>
         <section>
             <table>
-                <caption>SKILLS SUMMARY</caption>
+                <caption><h2>SKILLS SUMMARY</h2></caption>
                 <tbody>
                     <tr>
                         <td>Technical troubleshooting</td>
@@ -57,7 +60,7 @@
         <section>
             <h2>EDUCATION</h2>
             <p><strong>Bachelor's Degree, Computer Science</strong> &middot; (October 2026 - Present)<br><em>Western Governor's Univeristy</em></p>
-            <p><strong>The Odin Project</strong> &middot; (June 2025 - June 2026)<br<em>Open-source, full-stack, web development curriculum covering JavaScript, HTML, CSS, React, SQL, and Node.js</em></p>
+            <p><strong>The Odin Project</strong> &middot; (June 2025 - June 2026) <br><em>Open-source, full-stack, web development curriculum covering JavaScript, HTML, CSS, React, SQL, and Node.js</em></p>
             <p><strong>Bachelor's Degree, Sociology</strong> &middot; (September 2017 - August 2021)<br><em>University of California</em></p>
         </section>
         <hr>
