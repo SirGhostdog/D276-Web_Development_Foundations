@@ -100,6 +100,26 @@ mark{
     background-color: rgb(247, 39, 178);
 }
 
+form{
+    background-color: rgb(174, 195, 255);
+    border: 2px black double;
+    width: 50dvw;
+    border-radius: 8px;
+}
+
+#input1{
+    display: grid;
+    grid-template-columns: 20vw 20vw;
+}
+
+#input2{
+    
+}
+
+fieldset{
+    border-color: #003057;
+}
+
 span{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 

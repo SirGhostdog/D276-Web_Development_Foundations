@@ -29,43 +29,63 @@
         </p>
 
         <form action="https://wp.zybooks.com/form-viewer.php">
-            <label for="firstName">First Name</label>
-            <input type="text">
+            <div id="input1">
+                <div class="formItem">
+                    <label for="firstName">First Name</label>
+                    <input type="text">
+                </div>
 
-            <label for="lastName">Last Name</label>
-            <input type="text">
+                <div class="formItem">
+                    <label for="lastName">Last Name</label>
+                    <input type="text">
+                </div>
 
-            <label for="company">Company</label>
-            <input type="text">
+                <div class="formItem">
+                    <label for="company">Company</label>
+                    <input type="text">
+                </div>
 
-            <label for="email">Email</label>
-            <input type="email">
-            
-            <label for="phoneNumber">Phone Number</label>
-            <input type="tel">
-            
-            <label for="message"></label>
-            <textarea type="text" maxlength="300">
-                Leave a brief message...(max 300 char)
-            </textarea>
+                <div class="formItem">
+                    <label for="email">Email</label>
+                    <input type="email">
+                </div>
 
-            <fieldset>
-                <legend>Best Time to Contact</legend>
-                <input type="radio">
-                <label for="amTime">A.M.</label>
+                <div class="formItem">
+                    <label for="phoneNumber">Phone Number</label>
+                    <input type="tel">
+                </div>
+            </div>
+            <div id="input2">
+                <div class="formItem">
+                    <fieldset>
+                        <legend>Best Time to Contact</legend>
+                        <input type="radio">
+                        <label for="amTime">A.M.</label>
 
-                <input type="radio">
-                <label for="pmTime">P.M.</label>
+                        <input type="radio">
+                        <label for="pmTime">P.M.</label>
 
-                <input type="radio">
-                <label for="anytime">Anytime</label>
-            </fieldset>
-            
-            <select name="bestMethod" id="bestMethod">
-                <option value="email">Email</option>
-                <option value="phone">Phone</option>
-                <option value="text">Text</option>
-            </select>
+                        <input type="radio">
+                        <label for="anytime">Anytime</label>
+                    </fieldset>
+                </div>
+
+                <div class="formItem">
+                    <label for="bestMethod">Best Method for Contact</label> 
+                    <select name="bestMethod" id="bestMethod">
+                        <option value="email">Email</option>
+                        <option value="phone">Phone</option>
+                        <option value="text">Text</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="formItem" id="input3">
+                <label for="message"></label>
+                <textarea type="text" maxlength="300">
+                    Leave a brief message...(max 300 char)
+                </textarea>
+            </div>
             
             <button type="submit">Submit</button>
         </form>
