@@ -10,6 +10,7 @@ body{
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: space-between;
     height: 100dvh;
 }
 
@@ -31,7 +32,6 @@ nav{
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-weight: 700;
     font-size: 24px;
-    
 }
 
 .pageNav{
@@ -41,6 +41,7 @@ nav{
 a{
     text-decoration: none;
     color: #003057;
+    font-weight: 600;
 }
 
 a:hover{
@@ -52,9 +53,17 @@ main{
     display: flex;
     flex-direction: column;
     width: 80vw;
-    border: 2px black solid;
+    border: 2px rgb(0, 0, 0) solid;
     padding: 10px 20px;
     flex: 1;
+    max-height: 850px;
+    max-width: 700px;
+}
+
+#career-main{
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 1200px;
 }
 
 #cover-main{
@@ -63,6 +72,12 @@ main{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+#goals{
+    font-weight: 600;
+    font-size: 32px;
+    text-decoration: underline;
 }
 
 h2{
@@ -101,27 +116,84 @@ mark{
 }
 
 form{
-    background-color: rgb(174, 195, 255);
+    background-color: rgb(146, 224, 255);
     border: 2px black double;
     width: 50dvw;
     border-radius: 8px;
+    max-width: 600px;
+    height: 45dvh;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
 }
 
-#input1{
+.formItem{
+    display: flex;
+    flex-direction: column;
+}
+
+.inputDiv{
+    padding: 20px;
+}
+
+input, select{
+    height: 30px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#input-1{
     display: grid;
-    grid-template-columns: 20vw 20vw;
+    grid-template-columns: 10vw 10vw;
+    gap: 20px 10px;
 }
 
-#input2{
-    
+#input-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+
+fieldset{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 10dvw;
+}
+
+
+textarea{
+    height: 10dvh;
+    resize: none;
+}
+
+button{
+    height: 40px;
+    width: 160px;
+    border-radius: 8px;
+    background-color: #003057;
+    color: antiquewhite;
+    cursor: pointer; 
 }
 
 fieldset{
     border-color: #003057;
 }
 
+#form-vid{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+video{
+    max-height: 200px;
+    max-width: auto;
+}
+
 span{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: forestgreen;
 
 }
 footer{
@@ -130,4 +202,10 @@ footer{
     border-top: 2px #003057 solid; 
     flex-direction: column;
     align-items: center;
+}
+
+article{
+    display: flex;
+    padding-top: 10px;
+    gap: 20px;
 }
