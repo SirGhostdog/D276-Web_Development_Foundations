@@ -21,13 +21,15 @@
             <script>
                 const dateId = document.getElementById("date")
                 const currentDate = new Date()
-                dateId.textContent=currentDate.toDateString()
+                const dateString =currentDate.toDateString()
+                dateId.textContent=dateString
+                console.log("The date today is " + dateString)
             </script>
         </section>
         <hr>
         <section>
             <table>
-                <caption><h2>SKILLS SUMMARY</h2></caption>
+                <caption><h3>SKILLS SUMMARY</h2></caption>
                 <tbody>
                     <tr>
                         <td>Technical troubleshooting</td>

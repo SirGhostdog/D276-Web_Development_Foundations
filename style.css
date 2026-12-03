@@ -4,9 +4,7 @@
 }
 
 body{
-    background-image: url(Western\ Governors\ University\ \(WGU\)\ Logo\ Vector.svg);
-    background-size: 120px 120px;
-    background-repeat: repeat;
+    background: linear-gradient(to bottom right, white, #46B1EF, #003057);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -80,7 +78,7 @@ main{
     text-decoration: underline;
 }
 
-h2{
+h2, h3{
     padding: 5px 0px 10px 0px;
 }
 
@@ -181,14 +179,26 @@ fieldset{
 }
 
 #form-vid{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+
+#vid-img{
     display: flex;
-    justify-content: space-between;
-    gap: 100px;
+    flex-direction: column;
+    justify-content: space-around;
 }
 
 video{
     max-height: 200px;
     max-width: auto;
+    border: 2px #003057 solid;
+}
+
+img{
+    height: 140px;
+    width: auto;
 }
 
 span{
